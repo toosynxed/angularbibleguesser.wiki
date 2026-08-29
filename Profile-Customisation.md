@@ -27,9 +27,3 @@ From login / profile you can also:
 * Sign out or delete your account
 
 Sign in is recommended if you want stats, streaks, Scrolls, and cosmetics to persist.
-
-## Related
-
-* [[Marketplace]]
-* [[Settings]]
-* [[Multiplayer]]
