@@ -23,7 +23,3 @@ Overview of every playable mode. Tap a page for details.
 | Castle | Quest map | Marked under development — not playable yet |
 | [[Marketplace]] | Quest → Marketplace | Spend Scrolls on cosmetics |
 
-## Related
-
-* [[How-to-Play]]
-* [[Scoring]]
