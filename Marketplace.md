@@ -1,19 +1,18 @@
 # Marketplace
 
-Spend **Scrolls** on cosmetics for your display name in lobbies, leaderboards, and profile previews.
+Here, you can spend your **Scrolls** on cosmetics for your display name in lobbies and leaderboards.
 
-## How to open
+## How to open:
 
 [[Quest-Mode|Quest Map]] → **Marketplace**
 
-## Daily shop
+## Daily shop:
 
-* Each signed-in player gets **5 item slots** per day
+* Each signed-in player gets **5 random item slots** per day
 * Slots are chosen from categories that still have unowned items
 * Already owned items stay visible but greyed out as **Owned**
-* If nothing is left to offer in a category path, you may see “No Items Available For Purchase!”
 
-## Categories & items
+## Categories & items:
 
 ### Name effects
 
@@ -56,8 +55,4 @@ Spend **Scrolls** on cosmetics for your display name in lobbies, leaderboards, a
 
 Earn Scrolls primarily from [[Racetrack]].
 
-## Related
 
-* [[Quest-Mode]]
-* [[Profile-Customisation]]
-* [[Racetrack]]
