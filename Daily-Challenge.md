@@ -27,9 +27,3 @@ From home **Leaderboards**, Daily tracks include:
 
 * Daily streak
 * Daily average score
-
-## Related
-
-* [[Normal-Mode]]
-* [[Scoring]]
-* [[FAQ]]
