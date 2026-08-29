@@ -36,9 +36,3 @@ Home → **?** Help → **Rules**. This wiki expands on those with mode and Ques
 ## Who do I contact?
 
 Check the app footer for the support email and Discord link.
-
-## Related
-
-* [[Home]]
-* [[How-to-Play]]
-* [[Game-Modes]]
