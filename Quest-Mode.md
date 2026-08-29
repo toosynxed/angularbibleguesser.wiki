@@ -26,10 +26,3 @@ Map tooltips may mention challenge-style unlock flavour text; locations that are
 * Earn them by finishing [[Racetrack]] sets (signed-in)
 * Spend them in the [[Marketplace]]
 * New accounts start at **0**
-
-## Related
-
-* [[Academy]]
-* [[Racetrack]]
-* [[Marketplace]]
-* [[Profile-Customisation]]
