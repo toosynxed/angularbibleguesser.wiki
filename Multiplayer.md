@@ -30,15 +30,3 @@ Inactive lobbies expire after about **30 minutes**. If the host leaves, host dut
 * Scores submit each round
 * The host can advance / skip waiting between rounds
 * Final results show the lobby leaderboard
-
-## Tips
-
-* Sign in before creating a lobby if you want your name and cosmetics to stick
-* Use the spectator leaderboard for classrooms or watch parties
-* For solo practice with custom rules, use [[Custom-Create-and-Codes]] instead
-
-## Related
-
-* [[Scoring]]
-* [[Profile-Customisation]]
-* [[Game-Modes]]
