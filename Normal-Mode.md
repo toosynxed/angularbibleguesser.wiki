@@ -16,15 +16,3 @@ Home → **Normal Mode**
 ## Stats
 
 Signed-in players track Normal Mode stats (games played and averages) from the home **Stats** panel.
-
-## Tips
-
-* Use a little context to get book/chapter clues without revealing too much
-* **Refocus** if you scroll away from the highlighted verse
-* Switch between Scroll Picker and Classic Input for whichever is faster for you
-
-## Related
-
-* [[How-to-Play]]
-* [[Daily-Challenge]]
-* [[Scoring]]
