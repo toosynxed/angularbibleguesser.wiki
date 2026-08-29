@@ -21,9 +21,3 @@ If the connection fails, you’ll see an error — try again in a moment.
 
 * Ask “How do I join multiplayer?” rather than “Where is John 3:16?”
 * Keep questions about the **game**, not homework spoilers
-
-## Related
-
-* [[How-to-Play]]
-* [[FAQ]]
-* [[Game-Modes]]
