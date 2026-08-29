@@ -18,9 +18,3 @@ Preferences are stored on your device (local storage).
 You can save or reset settings from the settings page.
 
 > Some preferences may apply more fully than others depending on the current build (for example audio hooks or multiplayer name hiding). If a toggle doesn’t seem to change anything, try refreshing after save.
-
-## Related
-
-* [[Profile-Customisation]]
-* [[How-to-Play]]
-* [[FAQ]]
